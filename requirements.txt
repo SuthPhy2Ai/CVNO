@@ -1,0 +1,10 @@
+# Core CVNO operator, GPU voxel neighbor list, CSVR thermostat, and observables
+torch>=2.1.0
+numpy>=1.24.0
+
+# Optional: MACE-MP-0 reference MD generation, crystal builders, and publication plotting
+scipy>=1.10.0
+ase>=3.22.1
+mace-torch>=0.3.4
+matplotlib>=3.7.0
+pillow>=10.0.0

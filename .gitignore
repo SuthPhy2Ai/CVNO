@@ -1,0 +1,26 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local training runs & large scratch outputs
+runs/
+checkpoints/
+*.log
+
+# OS & IDE metadata
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.vscode/
+.idea/

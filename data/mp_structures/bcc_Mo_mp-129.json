@@ -1,0 +1,73 @@
+{
+  "formula_pretty": "Mo",
+  "symmetry": {
+    "crystal_system": "Cubic",
+    "symbol": "Im-3m",
+    "hall": "-I 4 2 3",
+    "number": 229,
+    "point_group": "m-3m",
+    "symprec": 0.1,
+    "angle_tolerance": 5.0,
+    "version": "2.7.0"
+  },
+  "material_id": "mp-aaaaaaez",
+  "structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          2.586349,
+          0.0,
+          -0.914413
+        ],
+        [
+          -1.293175,
+          2.239844,
+          -0.914413
+        ],
+        [
+          0.0,
+          0.0,
+          2.743238
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 2.7432375552201087,
+      "b": 2.743237842318817,
+      "c": 2.743238,
+      "alpha": 109.47122918325142,
+      "beta": 109.47123130329929,
+      "gamma": 109.47121828872712,
+      "volume": 15.89162790660502
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Mo",
+            "occu": 1.0
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "properties": {},
+        "label": "Mo",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  }
+}

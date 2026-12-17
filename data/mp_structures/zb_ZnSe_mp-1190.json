@@ -1,0 +1,93 @@
+{
+  "formula_pretty": "ZnSe",
+  "symmetry": {
+    "crystal_system": "Cubic",
+    "symbol": "F-43m",
+    "hall": "F -4 2 3",
+    "number": 216,
+    "point_group": "-43m",
+    "symprec": 0.1,
+    "angle_tolerance": 5.0,
+    "version": "2.7.0"
+  },
+  "material_id": "mp-aaaaabtu",
+  "structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          3.46901985,
+          0.0,
+          2.00283939
+        ],
+        [
+          1.15633995,
+          3.27062248,
+          2.00283939
+        ],
+        [
+          -0.0,
+          -0.0,
+          4.00567877
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 4.005679011332485,
+      "b": 4.005678358128986,
+      "c": 4.00567877,
+      "alpha": 59.99999651610043,
+      "beta": 60.000001910391944,
+      "gamma": 59.99999587930296,
+      "volume": 45.44784771695639
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Zn",
+            "occu": 1.0
+          }
+        ],
+        "abc": [
+          -0.0,
+          0.0,
+          -0.0
+        ],
+        "properties": {},
+        "label": "Zn",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Se",
+            "occu": 1.0
+          }
+        ],
+        "abc": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "properties": {},
+        "label": "Se",
+        "xyz": [
+          1.15633995,
+          0.81765562,
+          2.0028393875
+        ]
+      }
+    ]
+  }
+}

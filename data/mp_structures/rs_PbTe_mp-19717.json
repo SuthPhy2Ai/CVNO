@@ -1,0 +1,93 @@
+{
+  "formula_pretty": "TePb",
+  "symmetry": {
+    "crystal_system": "Cubic",
+    "symbol": "Fm-3m",
+    "hall": "-F 4 2 3",
+    "number": 225,
+    "point_group": "m-3m",
+    "symprec": 0.1,
+    "angle_tolerance": 5.0,
+    "version": "2.7.0"
+  },
+  "material_id": "mp-aaaabdej",
+  "structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          4.00601383,
+          2e-08,
+          2.31287352
+        ],
+        [
+          1.33533897,
+          3.77690621,
+          2.31287352
+        ],
+        [
+          -0.0,
+          -0.0,
+          4.62574704
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 4.625746504691805,
+      "b": 4.625746923844236,
+      "c": 4.62574704,
+      "alpha": 59.999999169344576,
+      "beta": 59.99999617189293,
+      "gamma": 59.99998749524482,
+      "volume": 69.98911846195519
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Te",
+            "occu": 1.0
+          }
+        ],
+        "abc": [
+          -0.0,
+          -0.0,
+          0.0
+        ],
+        "properties": {},
+        "label": "Te",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "Pb",
+            "occu": 1.0
+          }
+        ],
+        "abc": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "properties": {},
+        "label": "Pb",
+        "xyz": [
+          2.6706763999999996,
+          1.888453115,
+          4.62574704
+        ]
+      }
+    ]
+  }
+}

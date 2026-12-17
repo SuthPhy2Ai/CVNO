@@ -1,0 +1,97 @@
+{
+  "formula_pretty": "BN",
+  "symmetry": {
+    "crystal_system": "Cubic",
+    "symbol": "F-43m",
+    "hall": "F -4 2 3",
+    "number": 216,
+    "point_group": "-43m",
+    "symprec": 0.1,
+    "angle_tolerance": 5.0,
+    "version": "2.7.0"
+  },
+  "material_id": "mp-aaaaaclb",
+  "structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          0.0,
+          1.813001,
+          1.813001
+        ],
+        [
+          1.813001,
+          0.0,
+          1.813001
+        ],
+        [
+          1.813001,
+          1.813001,
+          0.0
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 2.5639706027959837,
+      "b": 2.5639706027959837,
+      "c": 2.5639706027959837,
+      "alpha": 59.99999999999999,
+      "beta": 59.99999999999999,
+      "gamma": 59.99999999999999,
+      "volume": 11.91856931582488
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "B",
+            "occu": 1.0
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "properties": {
+          "magmom": 0.0
+        },
+        "label": "B",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "N",
+            "occu": 1.0
+          }
+        ],
+        "abc": [
+          0.25,
+          0.25,
+          0.25
+        ],
+        "properties": {
+          "magmom": -0.0
+        },
+        "label": "N",
+        "xyz": [
+          0.9065005,
+          0.9065005,
+          0.9065005
+        ]
+      }
+    ]
+  }
+}

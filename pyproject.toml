@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cvno"
+version = "1.0.0"
+description = "Continuous-Time Equivariant Velocity Neural Operators for Condensed-Matter Molecular Dynamics"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "torch>=2.1.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+md = [
+    "scipy>=1.10.0",
+    "ase>=3.22.1",
+    "mace-torch>=0.3.4",
+    "matplotlib>=3.7.0",
+    "pillow>=10.0.0",
+]
+
+[tool.setuptools]
+py-modules = [
+    "operator_model",
+    "cell_list_3d",
+    "losses",
+    "rollout",
+    "thermostat",
+    "observables",
+    "train",
+]

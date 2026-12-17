@@ -1,0 +1,93 @@
+{
+  "formula_pretty": "MgO",
+  "symmetry": {
+    "crystal_system": "Cubic",
+    "symbol": "Fm-3m",
+    "hall": "-F 4 2 3",
+    "number": 225,
+    "point_group": "m-3m",
+    "symprec": 0.1,
+    "angle_tolerance": 5.0,
+    "version": "2.7.0"
+  },
+  "material_id": "mp-aaaaabwr",
+  "structure": {
+    "@module": "pymatgen.core.structure",
+    "@class": "Structure",
+    "charge": 0.0,
+    "lattice": {
+      "matrix": [
+        [
+          2.56829206,
+          -0.0,
+          1.48280459
+        ],
+        [
+          0.85609768,
+          2.4214088,
+          1.48280459
+        ],
+        [
+          -1e-08,
+          -0.0,
+          2.96560719
+        ]
+      ],
+      "pbc": [
+        true,
+        true,
+        true
+      ],
+      "a": 2.965608463297897,
+      "b": 2.9656084142286705,
+      "c": 2.96560719,
+      "alpha": 59.999991522641174,
+      "beta": 59.99999219878217,
+      "gamma": 59.99998781182175,
+      "volume": 18.4427700910204
+    },
+    "properties": {},
+    "sites": [
+      {
+        "species": [
+          {
+            "element": "Mg",
+            "occu": 1.0
+          }
+        ],
+        "abc": [
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "properties": {},
+        "label": "Mg",
+        "xyz": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "species": [
+          {
+            "element": "O",
+            "occu": 1.0
+          }
+        ],
+        "abc": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "properties": {},
+        "label": "O",
+        "xyz": [
+          1.712194865,
+          1.2107044,
+          2.965608185
+        ]
+      }
+    ]
+  }
+}
